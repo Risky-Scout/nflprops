@@ -39,7 +39,7 @@ dependencies = [
 
 [project.optional-dependencies]
 science = [
-  "numpy>=1.26,<2.5",
+  "numpy>=1.26,<2.6",
   "scipy>=1.11",
   "pyarrow>=15",
   "scikit-learn>=1.4",
